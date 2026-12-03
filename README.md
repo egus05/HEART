@@ -7,6 +7,25 @@
 >   python play_vs_ai.py                                  # 우리 최고 모델(my-opd-long) 3명과 대결
 >   python play_vs_ai.py --seats my-opd-long my-looped-opd hyunwoo-jung
 >   ```
+>   
+>  ```
+>  바로 실행하는 방법(복붙용)
+> git clone https://github.com/egus05/HEART.git
+> cd HEART
+> python -m pip install -e .
+>
+> # 기본: 우리 최고 모델(my-opd-long) 3명과 브라우저에서 바로 대결 (http://127.0.0.1:8080)
+> python play_vs_ai.py
+>
+> # 원하는 상대 조합으로 대결 (v4 최고 vs v5 경량 vs 공개 1위)
+> python play_vs_ai.py --seats my-opd-long my-looped-opd hyunwoo-jung --port 8080
+>
+> # 사용 가능한 모든 AI 목록 보기 / 전체 리그 순위 재현
+> python play_vs_ai.py --list
+> python eval_league.py --lineups 256 --rounds 4 --seed 0
+>   ```
+
+
 
 <div align="center">
 
