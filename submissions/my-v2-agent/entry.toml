@@ -1,0 +1,2 @@
+name = "slot-attn-v2"
+description = "Slot Self-Attention PPO with BC warm-start, Dual Centralized Critic, and Multi-Snapshot League"

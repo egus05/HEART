@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heart-marl"
+version = "0.1.0"
+description = "A fast, accelerator-native Hearts environment for competitive MARL"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Hyunwoo Park"}]
+keywords = [
+  "hearts",
+  "multi-agent",
+  "reinforcement-learning",
+  "jax",
+  "simulation",
+]
+dependencies = ["jax>=0.4.38", "numpy>=1.26"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/funny-rl/Heart"
+Repository = "https://github.com/funny-rl/Heart.git"
+Issues = "https://github.com/funny-rl/Heart/issues"
+Documentation = "https://github.com/funny-rl/Heart/tree/main/docs"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "tomli>=2; python_version < '3.11'"]
+render = ["pillow>=10"]
+contest = ["flatbuffers>=23"]
+dev = [
+  "build>=1",
+  "flatbuffers>=23",
+  "pillow>=10",
+  "pytest>=8",
+  "ruff>=0.6",
+  "tomli>=2; python_version < '3.11'",
+]
+
+[tool.setuptools.packages.find]
+include = ["heart*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
